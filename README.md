@@ -76,12 +76,12 @@ National Institute of Fashion Technology · 2020–2024 · CGPA: 8.6
 
 ---
 
-## 📬 Let's Connect
+I'm always up for talking about design, money apps or vibe coding.
 
 - 📧 [kokiltamta@gmail.com](mailto:kokiltamta@gmail.com)
-- 📱 +91 - 8957471992
-- 🌐 [My Portfolio](#)
-- 💼 [LinkedIn](#)
+- 📱 +91 89574 71992
+- 🌐 [kokiltamta.in](https://kokiltamta.in)
+- 💼 [linkedin.com/in/kokil-tamta](https://linkedin.com/in/kokil-tamta)
 
 ---
 
